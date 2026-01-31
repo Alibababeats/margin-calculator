@@ -1,4 +1,4 @@
-Basic margin calculator that used calculus principles such as derivitaves to find the maximum quantity (sale goal) of a product based on its price, cost, fixed expenses, and the curve coefficient.
+Basic margin calculator that uses calculus principles such as derivitaves to find the maximum quantity (sale goal) of a product based on its price, cost, fixed expenses, and the curve coefficient.
 
 How to use:
 call the class in the main function and run the debugger, the answer should appear in the terminal
